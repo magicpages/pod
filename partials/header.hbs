@@ -3,7 +3,7 @@
         <a href="{{@site.url}}"
             class="flex items-center gap-3 no-underline target-tap"
             style="color: var(--color-text);"
-            aria-label="{{@site.title}} — home">
+            aria-label="{{t "{title} — home" title=@site.title}}">
             {{!-- shows the publication logo from Settings → Site → Design & branding → Brand in the header  --}}
             {{#if @site.logo}}
                 <img
@@ -18,7 +18,7 @@
                 </span>
             {{/if}}
         </a>
-        <nav class="flex items-center gap-6 xl:gap-9" aria-label="Main navigation">
+        <nav class="flex items-center gap-6 xl:gap-9" aria-label="{{t "Main navigation"}}">
             {{navigation}}
 
             {{!-- data-ghost-search wires the Cmd/Ctrl+K shortcut + opens Ghost's sodo-search overlay. --}}
@@ -26,7 +26,7 @@
                 class="flex h-9 w-9 items-center justify-center rounded-full transition-colors"
                 style="background-color: var(--color-surface-alt); color: var(--color-text-strong);"
                 data-ghost-search
-                aria-label="Search">
+                aria-label="{{t "Search"}}">
                 <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
                     <circle cx="7" cy="7" r="5"/>
                     <path d="m11 11 3 3" stroke-linecap="round"/>
@@ -36,7 +36,7 @@
             <button type="button" class="flex h-9 w-9 items-center justify-center rounded-full transition-colors"
                 style="background-color: var(--color-surface-alt); color: var(--color-text-strong);"
                 data-pod-toggle-scheme
-                aria-label="Toggle color scheme"
+                aria-label="{{t "Toggle color scheme"}}"
                 aria-pressed="false">
                 <svg data-icon-moon viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
                     <path d="M6 0a6 6 0 1 0 7.99 7.99A7 7 0 0 1 6 0z"/>
@@ -47,16 +47,18 @@
                 </svg>
             </button>
 
-            <a href="{{@site.url}}/subscribe/" class="pill pill--filled hidden sm:inline-flex" aria-label="Subscribe to {{@site.title}}">
+            <a href="{{@site.url}}/subscribe/" class="pill pill--filled hidden sm:inline-flex" aria-label="{{t "Subscribe to {title}" title=@site.title}}">
                 <span class="h-1.5 w-1.5 rounded-full" style="background-color: var(--color-accent-500);"></span>
-                Subscribe
+                {{t "Subscribe"}}
             </a>
 
             <button type="button"
                 class="flex lg:hidden h-9 w-9 items-center justify-center rounded-full transition-colors"
                 style="background-color: var(--color-surface-alt); color: var(--color-text-strong);"
                 data-pod-toggle-menu
-                aria-label="Open menu"
+                aria-label="{{t "Open menu"}}"
+                data-label-open="{{t "Open menu"}}"
+                data-label-close="{{t "Close menu"}}"
                 aria-expanded="false"
                 aria-controls="pod-mobile-menu">
                 <svg data-icon-menu viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
@@ -73,12 +75,12 @@
         data-pod-mobile-menu
         class="hidden lg:hidden absolute left-0 right-0 top-full border-t"
         style="background-color: var(--color-bg); border-color: var(--color-border);">
-        <nav class="mx-auto max-w-content px-6 py-6" aria-label="Mobile navigation">
+        <nav class="mx-auto max-w-content px-6 py-6" aria-label="{{t "Mobile navigation"}}">
             {{> navigation type="mobile"}}
             <div class="mt-4">
                 <a href="{{@site.url}}/subscribe/" class="pill pill--filled inline-flex" style="font-size: 14px;">
                     <span class="h-1.5 w-1.5 rounded-full" style="background-color: var(--color-accent-500);"></span>
-                    Subscribe
+                    {{t "Subscribe"}}
                 </a>
             </div>
         </nav>

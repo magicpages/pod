@@ -6,10 +6,10 @@
 <div class="pod-player {{#if compact}}pod-player--compact{{/if}}" data-pod-player {{#if src}}data-src="{{src}}"{{/if}}>
 
     {{#unless compact}}
-    <button class="pod-player__skip" data-pod-skip="-30" type="button" aria-label="Skip back 30 seconds">−30</button>
+    <button class="pod-player__skip" data-pod-skip="-30" type="button" aria-label="{{t "Skip back 30 seconds"}}">−30</button>
     {{/unless}}
 
-    <button class="pod-player__button" data-pod-toggle type="button" aria-label="Play" data-playing="false">
+    <button class="pod-player__button" data-pod-toggle type="button" aria-label="{{t "Play"}}" data-label-play="{{t "Play"}}" data-label-pause="{{t "Pause"}}" data-playing="false">
         <svg data-icon-play class="pod-player__icon" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M8 5v14l11-7z"/>
         </svg>
@@ -20,10 +20,10 @@
     </button>
 
     {{#unless compact}}
-    <button class="pod-player__skip" data-pod-skip="30" type="button" aria-label="Skip forward 30 seconds">+30</button>
+    <button class="pod-player__skip" data-pod-skip="30" type="button" aria-label="{{t "Skip forward 30 seconds"}}">+30</button>
     {{/unless}}
 
-    <div class="pod-player__waveform" data-pod-scrub role="slider" aria-label="Seek" tabindex="0" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0"></div>
+    <div class="pod-player__waveform" data-pod-scrub role="slider" aria-label="{{t "Seek"}}" tabindex="0" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0"></div>
 
     <div class="pod-player__time">
         <span class="pod-player__time-current" data-pod-current>0:00</span>
@@ -32,8 +32,8 @@
 
     {{#unless compact}}
     {{!-- The accessible name starts with the visible "1×" (WCAG 2.5.3, Label in Name). --}}
-    <button class="pod-player__speed" data-pod-speed type="button"><span data-pod-speed-value>1×</span><span class="sr-only"> playback speed</span></button>
-    <a class="pod-player__download" data-pod-download href="{{src}}" download="{{download_name}}" aria-label="Download audio">
+    <button class="pod-player__speed" data-pod-speed type="button"><span data-pod-speed-value>1×</span><span class="sr-only"> {{t "playback speed"}}</span></button>
+    <a class="pod-player__download" data-pod-download href="{{src}}" download="{{download_name}}" aria-label="{{t "Download audio"}}">
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
             <path d="M12 4v12m0 0l-5-5m5 5l5-5M4 20h16"/>
         </svg>

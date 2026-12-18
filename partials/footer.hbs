@@ -5,7 +5,7 @@
                 <a href="{{@site.url}}"
                     class="flex items-center gap-3 no-underline target-tap"
                     style="color: var(--color-inverse-text);"
-                    aria-label="{{@site.title}} — home">
+                    aria-label="{{t "{title} — home" title=@site.title}}">
                     {{!-- shows the publication logo from Settings → Site → Design & branding → Brand in the footer  --}}
                     {{#if @site.logo}}
                         <img
@@ -27,24 +27,24 @@
 
             <div class="grid grid-cols-2 gap-10 sm:grid-cols-3 sm:gap-18">
                 <div>
-                    <h3 class="font-mono text-[11px] uppercase mb-3" style="letter-spacing: 0.12em; color: var(--color-accent-500);">Listen</h3>
+                    <h3 class="font-mono text-[11px] uppercase mb-3" style="letter-spacing: 0.12em; color: var(--color-accent-500);">{{t "Listen"}}</h3>
                     <ul class="list-none p-0 m-0 space-y-3">
                         <li><a href="podcast://{{#foreach (split @site.url separator="://")}}{{#unless @first}}{{this}}{{/unless}}{{/foreach}}/podcast/rss/" class="target-tap-block font-sans text-sm no-underline hover:underline" style="color: var(--color-inverse-text);" target="_blank" rel="noopener">Apple Podcasts</a></li>
                         {{#if @custom.subscribe_spotify_url}}<li><a href="{{@custom.subscribe_spotify_url}}" class="target-tap-block font-sans text-sm no-underline hover:underline" style="color: var(--color-inverse-text);" target="_blank" rel="noopener">Spotify</a></li>{{/if}}
                         <li><a href="overcast://x-callback-url/add?url={{encode @site.url}}%2Fpodcast%2Frss%2F" class="target-tap-block font-sans text-sm no-underline hover:underline" style="color: var(--color-inverse-text);" target="_blank" rel="noopener">Overcast</a></li>
-                        <li><a href="{{@site.url}}/podcast/rss/" class="target-tap-block font-sans text-sm no-underline hover:underline" style="color: var(--color-inverse-text);">RSS feed</a></li>
-                        <li><a href="{{@site.url}}/subscribe/" class="target-tap-block font-sans text-sm no-underline hover:underline" style="color: var(--color-accent-500);">All subscribe options →</a></li>
+                        <li><a href="{{@site.url}}/podcast/rss/" class="target-tap-block font-sans text-sm no-underline hover:underline" style="color: var(--color-inverse-text);">{{t "RSS feed"}}</a></li>
+                        <li><a href="{{@site.url}}/subscribe/" class="target-tap-block font-sans text-sm no-underline hover:underline" style="color: var(--color-accent-500);">{{t "All subscribe options →"}}</a></li>
                     </ul>
                 </div>
 
                 <div>
-                    <h3 class="font-mono text-[11px] uppercase mb-3" style="letter-spacing: 0.12em; color: var(--color-accent-500);">Show</h3>
+                    <h3 class="font-mono text-[11px] uppercase mb-3" style="letter-spacing: 0.12em; color: var(--color-accent-500);">{{t "Show"}}</h3>
                     {{> navigation type="footer"}}
                 </div>
 
                 {{#if @site.secondary_navigation}}
                 <div>
-                    <h3 class="font-mono text-[11px] uppercase mb-3" style="letter-spacing: 0.12em; color: var(--color-accent-500);">More</h3>
+                    <h3 class="font-mono text-[11px] uppercase mb-3" style="letter-spacing: 0.12em; color: var(--color-accent-500);">{{t "More"}}</h3>
                     {{navigation type="secondary"}}
                 </div>
                 {{/if}}

@@ -42,7 +42,7 @@ subscription, one place your audience talks to you.
   Ghost accent color.
 - **Full Ghost feature parity** — comments, member portal, tiers, prev / next
   episode navigation, tags, authors, recommendations, newsletter signup.
-- **Localised** — English, German, French, Spanish, Ukrainian, Italian.
+- **Localised** — English, German, French, Spanish, Ukrainian, Italian, Turkish.
 
 ## Install
 

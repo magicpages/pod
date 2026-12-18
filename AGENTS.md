@@ -183,7 +183,7 @@ The theme's advertised surface, most of which is exercised on
 - **Light / dark / system** color-scheme with a header toggle; default set
   via the `color_scheme_default` custom setting. Publisher's Ghost accent
   drives the site accent — the theme reads from it, doesn't override.
-- **Locales** — English, German, French, Spanish, Ukrainian, Italian. All
+- **Locales** — English, German, French, Spanish, Ukrainian, Italian, Turkish. All
   UI strings route through the `{{t}}` helper.
 
 ## Code style & conventions
