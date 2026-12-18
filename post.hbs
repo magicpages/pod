@@ -13,7 +13,7 @@
     {{/contentFor}}
 {{/if}}
 
-<nav aria-label="Breadcrumb" class="px-6 sm:px-10 lg:px-20 pt-6 pb-2" style="color: var(--color-text-muted);">
+<nav aria-label="{{t "Breadcrumb"}}" class="px-6 sm:px-10 lg:px-20 pt-6 pb-2" style="color: var(--color-text-muted);">
     <div class="mx-auto max-w-content flex flex-wrap items-center gap-2.5 font-sans text-[13px]">
         <a href="{{@site.url}}" class="target-tap no-underline hover:underline" style="color: inherit;">{{t "Episodes"}}</a>
         <span style="color: var(--color-border-strong);">/</span>
@@ -114,7 +114,7 @@
 
             {{#match @site.comments_enabled "!=" "off"}}
             <section class="mt-12">
-                {{comments mode="auto" title="Discussion"}}
+                {{comments mode="auto" title=(t "Discussion")}}
             </section>
             {{/match}}
         </article>
@@ -147,7 +147,7 @@
     {{/if}}
 {{/get}}
 
-<nav aria-label="Episode navigation" class="px-6 sm:px-10 lg:px-20 py-12 sm:py-16" style="background-color: var(--color-bg);">
+<nav aria-label="{{t "Episode navigation"}}" class="px-6 sm:px-10 lg:px-20 py-12 sm:py-16" style="background-color: var(--color-bg);">
     <div class="mx-auto max-w-content grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-8">
         {{#prev_post}}
             <a href="{{url}}" class="card no-underline flex flex-col gap-2 p-6 group" style="color: var(--color-text);">

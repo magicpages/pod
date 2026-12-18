@@ -39,7 +39,10 @@ function bindMobileMenu() {
 
   const setOpen = (open) => {
     button.setAttribute('aria-expanded', open ? 'true' : 'false');
-    button.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    button.setAttribute(
+      'aria-label',
+      open ? button.dataset.labelClose || 'Close menu' : button.dataset.labelOpen || 'Open menu',
+    );
     menu.classList.toggle('hidden', !open);
     const iconMenu = button.querySelector('[data-icon-menu]');
     const iconClose = button.querySelector('[data-icon-close]');

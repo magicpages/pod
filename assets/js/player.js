@@ -267,7 +267,8 @@ class PodPlayer {
 
   #setPlayingState(isPlaying) {
     if (!this.toggleBtn) return;
-    this.toggleBtn.setAttribute('aria-label', isPlaying ? 'Pause' : 'Play');
+    const { labelPlay = 'Play', labelPause = 'Pause' } = this.toggleBtn.dataset;
+    this.toggleBtn.setAttribute('aria-label', isPlaying ? labelPause : labelPlay);
     this.toggleBtn.dataset.playing = isPlaying ? 'true' : 'false';
     const playIcon = this.toggleBtn.querySelector('[data-icon-play]');
     const pauseIcon = this.toggleBtn.querySelector('[data-icon-pause]');
