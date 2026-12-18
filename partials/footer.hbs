@@ -5,7 +5,7 @@
                 <a href="{{@site.url}}"
                     class="flex items-center gap-3 no-underline target-tap"
                     style="color: var(--color-inverse-text);"
-                    aria-label="{{@site.title}} — home">
+                    aria-label="{{t "{title} — home" title=@site.title}}">
                     {{!-- shows the publication logo from Settings → Site → Design & branding → Brand in the footer  --}}
                     {{#if @site.logo}}
                         <img

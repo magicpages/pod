@@ -65,5 +65,6 @@
   "Close menu": "Menüyü kapat",
   "Mobile navigation": "Mobil menü",
   "Breadcrumb": "Gezinti yolu",
-  "Episode navigation": "Bölümler arası gezinme"
+  "Episode navigation": "Bölümler arası gezinme",
+  "{title} — home": "{title} — ana sayfa"
 }
