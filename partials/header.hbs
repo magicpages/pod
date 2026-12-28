@@ -19,7 +19,7 @@
             {{/if}}
         </a>
         <nav class="flex items-center gap-6 xl:gap-9" aria-label="Main navigation">
-            {{navigation}}
+            {{navigation location="header"}}
 
             {{!-- data-ghost-search wires the Cmd/Ctrl+K shortcut + opens Ghost's sodo-search overlay. --}}
             <button type="button"
@@ -74,7 +74,7 @@
         class="hidden lg:hidden absolute left-0 right-0 top-full border-t"
         style="background-color: var(--color-bg); border-color: var(--color-border);">
         <nav class="mx-auto max-w-content px-6 py-6" aria-label="Mobile navigation">
-            {{> navigation type="mobile"}}
+            {{navigation location="mobile"}}
             <div class="mt-4">
                 <a href="{{@site.url}}/subscribe/" class="pill pill--filled inline-flex" style="font-size: 14px;">
                     <span class="h-1.5 w-1.5 rounded-full" style="background-color: var(--color-accent-500);"></span>
